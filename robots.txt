@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://dvdvisuals.github.io/DVD-VISUALS/sitemap.xml
